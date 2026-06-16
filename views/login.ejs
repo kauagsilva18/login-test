@@ -1,0 +1,59 @@
+login ejs
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <style>
+        input{
+            padding: 10px 14px;
+            border: 2px solid #d9d9e3;
+            border-radius: 10px;
+            font-size: 15px;
+        }
+        input:focus{
+            border-color: #5b4be6;
+        }
+        .campo_maneiro{
+            display: flex;
+            flex-direction: row;
+            gap: 6px;
+            margin-bottom: 16px;
+        }
+        label{
+            font-weight: 600;
+        }
+        .botao{
+            background: #5b4be6;
+            color: white;
+            border: none;
+            padding: 12px 14px;
+            border-radius: 10px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+        .botao:hover{background:#4334c9;}
+    </style>
+</head>
+<body>
+       
+    <form action="/postDOlogin3" method="post" >
+        <h2>Entrar</h2>
+        <div class="campo_maneiro">
+            <label for="nome">Nome de usuario</label>
+            <input type="text" id="nome" name="nome" required>
+        </div>
+        <div class="campo_maneiro">
+            <label for="senha">Senha</label>
+            <input type="password" id="senha" name="senha" required>
+        </div>
+        <br>
+        </div>
+        <button type="submit" class="botao"> Entrar </button>
+    </form>
+       
+
+
+</body>
+</html>
